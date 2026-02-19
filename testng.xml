@@ -1,0 +1,13 @@
+<suite name="CookieDemo"> 
+
+  <test name="CookieDemoTest"> 
+
+    <classes> 
+
+      <class name="demo.desiredCapabolities"/> 
+
+    </classes> 
+
+  </test> 
+
+</suite> 
